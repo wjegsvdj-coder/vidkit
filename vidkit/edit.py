@@ -3,7 +3,7 @@ import json
 import os
 import subprocess
 
-from . import audio, effects, horror, scenes
+from . import audio, effects, horror, retention, scenes
 
 
 def _run(cmd):
@@ -57,6 +57,9 @@ def build(spec, workdir):
     """spec: {scenes:[{image|mood, narration, caption, zoom, grade, secs?}], out, fps?}"""
     os.makedirs(workdir, exist_ok=True)
     fps = spec.get("fps", 30)
+    pace = retention.PACING.get(spec.get("pacing", ""), {})
+    if spec.get("cta") and not retention.cta_state(spec.get("views"))["cta"]:
+        spec["cta"] = False          # owner rule: 10k views se pehle CTA nahi
     lines = [{"text": s["narration"], "gap": s.get("gap", 0.32)} for s in spec["scenes"]]
     from . import voice
     narr_path, timings, total = voice.build(
@@ -72,7 +75,8 @@ def build(spec, workdir):
         plate = sc.get("image") or make_plate(sc, workdir, i)
         out = os.path.join(workdir, f"clip{i:03d}.mp4")
         render_clip(plate, out, secs, fps=fps, zoom=sc.get("zoom", "in" if i % 2 == 0 else "out"),
-                    amount=sc.get("amount", 0.12), grade=sc.get("grade", "warm"),
+                    amount=sc.get("amount", pace.get("zoom", 0.12)),
+                    grade=sc.get("grade", pace.get("grade", "warm")),
                     pan=sc.get("pan", 0.0), motion_blur=sc.get("motion_blur", True),
                     grain=sc.get("grain", True), vignette=sc.get("vignette", True))
         clips.append(out)
@@ -94,4 +98,6 @@ def build(spec, workdir):
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     _run([effects.ffmpeg_bin(), "-y", "-i", silent, "-i", mix, "-map", "0:v", "-map", "1:a",
           "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out])
-    return {"out": out, "seconds": round(total, 2), "scenes": len(clips), **info}
+    warnings = retention.validate(spec, spec.get("views"))
+    return {"out": out, "seconds": round(total, 2), "scenes": len(clips),
+            "cta": bool(spec.get("cta")), "warnings": warnings, **info}

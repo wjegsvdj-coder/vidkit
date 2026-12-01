@@ -1,0 +1,25 @@
+{
+ "slug": "suspense-demo",
+ "out": "out/suspense_demo.mp4",
+ "pacing": "horror",
+ "views": 4200,
+ "cta": false,
+ "voice": "hi-IN-SwaraNeural",
+ "rate": "-6%",
+ "gap": 0.34,
+ "music": 0.24,
+ "scenes": [
+  {"style": "horror", "mood": "moon", "trees": [[420, 1000, 3.2]], "fog": 0.45,
+   "narration": "कुएँ से रस्सी गायब थी, पर पानी भरा हुआ था।", "zoom": "in",
+   "sfx": [{"name": "wind", "at": 0.1, "gain": 0.3}]},
+  {"style": "horror", "mood": "fog", "figures": [[900, 1010, 300, true]], "fog": 0.6,
+   "narration": "गाँव वालों ने कहा, शायद किसी ने खींच ली होगी।", "zoom": "out",
+   "sfx": [{"name": "steps", "at": 0.2, "gain": 0.2}]},
+  {"style": "horror", "mood": "dark", "fog": 0.75, "trees": [[1600, 1005, 2.8]],
+   "narration": "पर उस रात हर घर के दरवाज़े पर गीले पैरों के निशान थे।", "zoom": "in", "grade": "ash",
+   "sfx": [{"name": "heartbeat", "at": 0.3, "gain": 0.3}, {"name": "creak", "at": 1.6, "gain": 0.22}]},
+  {"style": "horror", "mood": "dark", "fog": 0.85,
+   "narration": "और सबसे अंदर वाले घर के निशान, कुएँ की ओर नहीं, छत की ओर जा रहे थे।", "zoom": "out", "grade": "cold",
+   "sfx": [{"name": "whisper", "at": 0.4, "gain": 0.34}, {"name": "drone", "at": 0.0, "gain": 0.2}]}
+ ]
+}

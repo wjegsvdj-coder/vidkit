@@ -33,6 +33,22 @@ Code-only video production kit for Hindi story videos. **No AI images, no stock 
 
 Pacing for horror: cuts every 1.5-2.5s, hook names the wrong thing inside 3s, one scare, one unresolved thread at the end.
 
+## Retention engine
+
+`vidkit.retention` encodes the owner's rules so a script can be checked, not just written:
+
+* 10-beat horror/suspense sheet: hook (wrong detail in 3s), clue, escalation, red herring,
+  point of no return, mid-twist at the halfway mark, escalation, false calm, reveal, unresolved.
+* `plan(seconds)` returns absolute times per beat, `open_loops()` says when to open a new
+  question (every 45s, at least two alive), `SFX_BY_BEAT` maps each beat to its sound.
+* `cta_state(views)`: **no CTA below 10k views**, soft CTA 10k-30k, full CTA above 30k.
+  `build()` forces `cta:false` and warns if a spec tries to sneak one in early.
+* `validate()` flags too few shots, long gaps, premature CTA.
+
+```json
+{"pacing": "horror", "views": 4200, "cta": false}
+```
+
 ## Install
 
 ```bash
