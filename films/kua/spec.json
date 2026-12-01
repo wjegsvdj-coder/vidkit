@@ -1,0 +1,2419 @@
+{
+ "slug": "kuen-ki-rassi",
+ "out": "films/kua/out/kuen_ki_rassi.mp4",
+ "pacing": "horror",
+ "views": 0,
+ "cta": false,
+ "voice": "hi-IN-SwaraNeural",
+ "rate": "-4%",
+ "gap": 0.34,
+ "music": 0.24,
+ "crf": 26,
+ "scenes": [
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.3,
+   "shots": 2,
+   "narration": "कुएँ की रस्सी गायब थी, फिर पानी ऊपर कैसे आया?",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "wind",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.36,
+   "shots": 2,
+   "narration": "गाँव में किसी ने रस्सी नहीं खींची थी, और ढक्कन बंद था।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "wind",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.36,
+   "shots": 2,
+   "narration": "और कुएँ के किनारे गीले पैरों के निशान थे, जो नीचे से ऊपर आ रहे थे।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "wind",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "night",
+   "grade": "ash",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.37,
+   "shots": 2,
+   "narration": "सुबह रामू ने देखा कि कुएँ का ढक्कन खुला है, और वो उसे बंद करके गया था।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "night",
+   "grade": "ash",
+   "trees": [],
+   "figures": [],
+   "fog": 0.38,
+   "shots": 2,
+   "narration": "उसने चारों तरफ देखा, कोई नहीं था, सिर्फ़ मुर्गे भी चुप थे।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "night",
+   "grade": "ash",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.38,
+   "shots": 2,
+   "narration": "गाँव के लोगों ने कहा, रस्सी कोई जानवर खींच ले गया होगा।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "night",
+   "grade": "ash",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.39,
+   "shots": 2,
+   "narration": "पर जानवर रस्सी ले जाए, तो पानी ऊपर तक क्यों भर जाता है?",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "night",
+   "grade": "ash",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.39,
+   "shots": 2,
+   "narration": "अगली सुबह वो रस्सी भी गायब थी, और लाल धागा कुएँ के किनारे पड़ा था।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "night",
+   "grade": "ash",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.4,
+   "shots": 2,
+   "narration": "पानी फिर ऊपर तक भरा था, बिल्कुल ढक्कन को छू रहा था।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "night",
+   "grade": "ash",
+   "trees": [],
+   "figures": [],
+   "fog": 0.41,
+   "shots": 2,
+   "narration": "दादी ने कहा, इस कुएँ में कुछ रहता है, और वो पानी से ऊपर आता है।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "night",
+   "grade": "ash",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.41,
+   "shots": 2,
+   "narration": "रामू ने हँसकर कहा, दादी, कुआँ पानी देता है, डर नहीं।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.42,
+   "shots": 2,
+   "narration": "दूसरी रात गाँव के सारे कुत्ते चुप थे, एक भी नहीं भौंका।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [
+    [
+     1200,
+     1010,
+     290,
+     true
+    ]
+   ],
+   "fog": 0.43,
+   "shots": 2,
+   "narration": "भैरो चौकीदार ने देखा कि छत पर कोई खड़ा था, पर उसके पैर नहीं दिख रहे थे।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.43,
+   "shots": 2,
+   "narration": "उसने लालटेन उठाई, और छत खाली थी, सिर्फ़ पानी की एक लकीर बनी हुई थी।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.44,
+   "shots": 2,
+   "narration": "तीसरी रात कुएँ का पानी ढक्कन को धक्का दे रहा था, जैसे अंदर से कोई साँस ले रहा हो।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.44,
+   "shots": 2,
+   "narration": "जैसे पत्थर किसी चीज़ पर गिरा हो, जो पानी के ऊपर तैर रही थी।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [
+    [
+     1200,
+     1010,
+     290,
+     true
+    ]
+   ],
+   "fog": 0.45,
+   "shots": 2,
+   "narration": "गाँव की औरतें कुएँ पर जाना बंद कर दीं, पानी दूर के तालाब से लाने लगीं।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.46,
+   "shots": 2,
+   "narration": "पर हर सुबह कुएँ का ढक्कन खुला मिलता, और नीचे से भाप निकलती।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.46,
+   "shots": 2,
+   "narration": "रामू ने कहा, मैं आज रात कुएँ पर बैठूँगा, और देखूँगा कौन है।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.47,
+   "shots": 2,
+   "narration": "रामू हँसा, और बोला, नाम लेने से क्या होता है, दादी?",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [
+    [
+     1200,
+     1010,
+     290,
+     true
+    ]
+   ],
+   "fog": 0.48,
+   "shots": 2,
+   "narration": "दादी ने कुछ नहीं कहा, सिर्फ़ उसका माथा चूमा।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.48,
+   "shots": 2,
+   "narration": "उस रात रामू कुएँ के पास बैठा, और चाँद बादल में छिप गया।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.49,
+   "shots": 2,
+   "narration": "आधी रात को कदमों की आवाज़ आई, धीरे-धीरे, जैसे कोई घसीट कर चल रहा हो।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "whisper",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.5,
+   "shots": 2,
+   "narration": "उस रात रामू सो नहीं पाया, और उसने खिड़की से कुएँ की तरफ देखा।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.5,
+   "shots": 2,
+   "narration": "चाँद निकला, और कुएँ के ढक्कन पर कोई बैठा था।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.51,
+   "shots": 2,
+   "narration": "वो उतरा, धीरे-धीरे, और उसके कपड़ों से पानी टपक रहा था।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.51,
+   "shots": 2,
+   "narration": "रामू ने देखा कि उसके पैर उल्टे थे, एड़ी आगे और पंजे पीछे।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.52,
+   "shots": 2,
+   "narration": "वो सीधा रामू के घर की तरफ चला, और दरवाज़े पर हाथ रखा।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.53,
+   "shots": 2,
+   "narration": "दरवाज़े पर गीला निशान बना, और वो निशान धीरे-धीरे ऊपर चढ़ने लगा।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.53,
+   "shots": 2,
+   "narration": "रामू समझ गया, वो चीज़ कुएँ में पानी पीने नहीं आती।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.54,
+   "shots": 2,
+   "narration": "वो कुएँ का इस्तेमाल सीढ़ी की तरह करती है, और ऊपर आती है।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.55,
+   "shots": 2,
+   "narration": "और जो रस्सी गायब होती है, वो वो नहीं ले जाता, वो उसे बाँधता है।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.55,
+   "shots": 2,
+   "narration": "रामू ने दादी को जगाया, और दादी ने कहा, अब देर हो गई, बेटा।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.56,
+   "shots": 2,
+   "narration": "दादी ने बताया, तेरे बाबा ने इस कुएँ को बंद किया था, चालीस साल पहले।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.57,
+   "shots": 2,
+   "narration": "उस रात उन्होंने कुएँ के ऊपर पत्थर का बोझ रख दिया, और तीन दिन कुछ नहीं हुआ।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "ash",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.57,
+   "shots": 2,
+   "narration": "रामू ने मना किया, पर गाँव ने सुनी नहीं।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "ash",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.58,
+   "shots": 2,
+   "narration": "तीसरी रात पत्थर हिला, और उसके नीचे से पानी की धार निकली।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "ash",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.58,
+   "shots": 2,
+   "narration": "पानी गली में फैल गया, और वो गली के कुत्तों तक पहुँचा।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "ash",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.59,
+   "shots": 2,
+   "narration": "सुबह कुत्ते गली में मरे मिले, और उनके शरीर सूखे थे।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "ash",
+   "trees": [],
+   "figures": [],
+   "fog": 0.6,
+   "shots": 2,
+   "narration": "रामू ने कुएँ का ढक्कन उठाया, और अंदर पानी नहीं, सूखी ज़मीन थी।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "ash",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.6,
+   "shots": 2,
+   "narration": "नीचे बस एक गीला निशान था, और वो निशान सीढ़ी की तरह ऊपर आ रहा था।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "ash",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.61,
+   "shots": 2,
+   "narration": "उस रात रामू की माँ ने कहा, किसी ने मेरा नाम लिया, बाहर से।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "ash",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.62,
+   "shots": 2,
+   "narration": "रामू ने बाहर देखा, कोई नहीं था, सिर्फ़ कुएँ का ढक्कन खुला था।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "ash",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.62,
+   "shots": 2,
+   "narration": "रामू ने कुएँ को देखा, और उसे लगा कि कुआँ उसकी तरफ देख रहा है।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "ash",
+   "trees": [],
+   "figures": [],
+   "fog": 0.63,
+   "shots": 2,
+   "narration": "दादी ने कहा, वो नाम लेता है, और जो नाम लेता है, वो उसे अपने पास बुलाता है।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "ash",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.63,
+   "shots": 2,
+   "narration": "रामू ने पूछा, और अगर कोई नाम न ले? दादी ने कहा, तो वो खुद नाम चुन लेता है।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.64,
+   "shots": 2,
+   "narration": "अगले दिन गाँव में मेला था, और सब हँस रहे थे।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.65,
+   "shots": 2,
+   "narration": "रामू भी हँसा, और उसने सोचा, शायद सब ठीक हो गया है।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.65,
+   "shots": 2,
+   "narration": "शाम को उसने कुएँ पर जाकर देखा, पानी साफ़ था, और ऊपर तक भरा था।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.66,
+   "shots": 2,
+   "narration": "उसने पानी में अपना चेहरा देखा, और चेहरा ठीक था।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.67,
+   "shots": 2,
+   "narration": "पर जब वो हटा, तो पानी में चेहरा वहीं रहा।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.67,
+   "shots": 2,
+   "narration": "रामू ने पीछे देखा, कोई नहीं था, और पानी में चेहरा मुस्कुरा रहा था।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.68,
+   "shots": 2,
+   "narration": "उसने जल्दी से ढक्कन बंद किया, और घर भागा।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.69,
+   "shots": 2,
+   "narration": "रात में उसने अपनी आँखें बंद कीं, और उसे पानी की आवाज़ सुनाई दी।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.69,
+   "shots": 2,
+   "narration": "आवाज़ उसके कमरे के अंदर से आ रही थी, छत से नहीं, फर्श से।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.7,
+   "shots": 2,
+   "narration": "रामू उठा, और उसने देखा कि उसके कमरे का फर्श गीला था।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.7,
+   "shots": 2,
+   "narration": "गीलापन दरवाज़े से आ रहा था, और दरवाज़े के नीचे से पानी अंदर आ रहा था।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.71,
+   "shots": 2,
+   "narration": "उसने दरवाज़ा खोला, और बाहर पूरी गली में पानी था, घुटनों तक।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.72,
+   "shots": 2,
+   "narration": "और पानी कुएँ से आ रहा था, पर कुएँ का ढक्कन बंद था।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.72,
+   "shots": 2,
+   "narration": "रामू ने देखा कि पानी के ऊपर एक परछाई तैर रही है, और वो उसकी अपनी है।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.73,
+   "shots": 2,
+   "narration": "पर वो परछाई उसके साथ नहीं चल रही थी, वो उसकी तरफ आ रही थी।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.74,
+   "shots": 2,
+   "narration": "तभी दादी ने पीछे से कहा, मत देख, बेटा, आँख मत मिला।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.74,
+   "shots": 2,
+   "narration": "रामू ने दादी की तरफ देखा, और दादी के पैर पानी के ऊपर थे।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.75,
+   "shots": 2,
+   "narration": "दादी ने कहा, मैं चालीस साल से तुझे बचा रही हूँ, आज नहीं बचा पाऊँगी।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.76,
+   "shots": 2,
+   "narration": "रामू ने कहा, दादी, आप क्या कह रही हैं?",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.76,
+   "shots": 2,
+   "narration": "दादी ने कहा, जो कुएँ में था, वो तेरे बाबा ने बंद किया था, और बदले में खुद अंदर रहा।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.77,
+   "shots": 2,
+   "narration": "और अब वो बाहर आना चाहता है, और उसे एक नाम चाहिए।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "cold",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.77,
+   "shots": 2,
+   "narration": "रामू ने पूछा, किसका नाम? और दादी ने कहा, तेरा।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.1,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.78,
+   "shots": 2,
+   "narration": "उस रात ठीक बारह बजे कुएँ का ढक्कन अपने आप खुला।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.79,
+   "shots": 2,
+   "narration": "पानी ऊपर आया, और गली में फैल गया, और सब कुछ चुप हो गया।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [],
+   "fog": 0.79,
+   "shots": 2,
+   "narration": "रामू ने अपना नाम सुना, पर आवाज़ उसके अपने मुँह से नहीं आई।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.8,
+   "shots": 2,
+   "narration": "वो आवाज़ कुएँ से आई, और उसमें रामू की ही आवाज़ थी।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.81,
+   "shots": 2,
+   "narration": "दादी ने रामू का हाथ पकड़ा, और दोनों पानी में खड़े रहे।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [],
+   "fog": 0.81,
+   "shots": 2,
+   "narration": "और तभी पानी रुक गया, जैसे किसी ने उसे रोक दिया हो।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [],
+   "figures": [],
+   "fog": 0.82,
+   "shots": 2,
+   "narration": "कुएँ से आवाज़ आई, अगली रात, तेरा नाम नहीं, तेरे बाद वाला नाम।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     420,
+     1005,
+     3.2
+    ],
+    [
+     1620,
+     1010,
+     2.8
+    ]
+   ],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.82,
+   "shots": 2,
+   "narration": "रामू ने पीछे देखा, और उसके पीछे उसका छोटा भाई खड़ा था।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     1500,
+     1000,
+     3.4
+    ]
+   ],
+   "figures": [],
+   "fog": 0.83,
+   "shots": 2,
+   "narration": "कुएँ ने फिर बोला, और इस बार आवाज़ में हँसी थी।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     300,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.84,
+   "shots": 2,
+   "narration": "रामू ने भाई को उठाया, और वो भागे, पर पानी उनके पीछे-पीछे आ रहा था।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     1750,
+     1005,
+     3.0
+    ]
+   ],
+   "figures": [
+    [
+     900,
+     1010,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.84,
+   "shots": 2,
+   "narration": "और जब सुबह हुई, तो गाँव में कुआँ नहीं था, सिर्फ़ एक गड्ढा था।",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [],
+   "figures": [],
+   "fog": 0.85,
+   "shots": 2,
+   "narration": "पर गड्ढे के अंदर से आवाज़ आ रही थी, और वो गिन रही थी, एक, दो, तीन।",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.1,
+     "gain": 0.22
+    }
+   ]
+  }
+ ],
+ "seconds": 432
+}

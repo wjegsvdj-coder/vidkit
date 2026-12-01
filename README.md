@@ -75,6 +75,22 @@ python -m vidkit check examples/suspense.json --seconds 19.5 --views 4200
 
 `check` scores a spec 0-100 and exits non-zero below 70, so a weak script cannot slip through.
 
+## Studio audio chain
+
+`audio.master()` runs the mix through a real chain instead of a raw sum:
+
+* high-pass at 55 Hz, low shelf +1.5 dB at 180 Hz
+* glue compressor (-20 dB, 2.6:1) so whispers and screams sit together
+* room reverb (wet 0.18) for the horror sense of space
+* limiter at -1.2 dB, then **pyloudnorm to -16 LUFS** with peak guard
+* BGM is ducked by the narration envelope; SFX cues fire per beat
+
+`python -m vidkit remix spec.json` rebuilds only the audio and re-muxes it onto the
+existing video, so a mix change costs seconds instead of a re-render.
+
+Tools in use: numpy, PIL, soundfile, ffmpeg (zoompan, tmix, noise, vignette, unsharp,
+colorbalance), pedalboard, pyloudnorm, edge-tts, uharfbuzz, freetype, moviepy.
+
 ## Install
 
 ```bash

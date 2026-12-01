@@ -124,7 +124,39 @@ def _duck(narr):
     return np.clip(out / q, 0, 1)
 
 
-def master(narration_path, cues, dur, out_path, music=0.22, sfx_gain=0.30):
+def _polish(mix, sr, reverb=0.18, lufs=-16.0):
+    """Studio chain: high-pass, glue compressor, small room reverb, limiter, LUFS target."""
+    try:
+        from pedalboard import (Pedalboard, HighpassFilter, Compressor, Reverb,
+                                Limiter, LowShelfFilter)
+        board = Pedalboard([
+            HighpassFilter(cutoff_frequency_hz=55),
+            LowShelfFilter(cutoff_frequency_hz=180, gain_db=1.5),
+            Compressor(threshold_db=-20, ratio=2.6, attack_ms=8, release_ms=180),
+            Reverb(room_size=0.42, damping=0.72, wet_level=reverb, dry_level=1.0 - reverb * 0.35),
+            Limiter(threshold_db=-1.2, release_ms=90),
+        ])
+        mix = board(mix.astype(np.float32), sr)
+        if mix.ndim > 1:
+            mix = mix.mean(axis=0)
+    except Exception:
+        pass
+    try:
+        import pyloudnorm as pyln
+        meter = pyln.Meter(sr)
+        loud = meter.integrated_loudness(mix)
+        if np.isfinite(loud):
+            mix = pyln.normalize.loudness(mix, loud, lufs)
+    except Exception:
+        pass
+    peak = float(np.abs(mix).max()) or 1.0
+    if peak > 0.97:
+        mix = mix / peak * 0.97
+    return mix.astype(np.float32)
+
+
+def master(narration_path, cues, dur, out_path, music=0.22, sfx_gain=0.30,
+           reverb=0.18, lufs=-16.0):
     narr, sr = sf.read(narration_path, dtype="float32")
     if narr.ndim > 1:
         narr = narr.mean(axis=1)
@@ -149,7 +181,6 @@ def master(narration_path, cues, dur, out_path, music=0.22, sfx_gain=0.30):
         seg[-f:] *= np.linspace(1, 0, f)
         mix[i0:i1] += seg * gain * (sfx_gain / 0.30)
         placed += 1
-    peak = float(np.abs(mix).max()) or 1.0
-    mix = mix / peak * 0.93
+    mix = _polish(mix, SR, reverb=reverb, lufs=lufs)
     sf.write(out_path, mix.astype(np.float32), SR)
-    return {"seconds": round(n / SR, 2), "cues_placed": placed}
+    return {"seconds": round(n / SR, 2), "cues_placed": placed, "lufs": lufs}

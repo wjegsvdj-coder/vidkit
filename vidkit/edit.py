@@ -41,7 +41,7 @@ def make_plate(spec_scene, workdir, idx):
 
 
 def render_clip(plate, out, secs, fps=30, zoom="in", amount=0.12, grade="warm", pan=0.0,
-                motion_blur=True, grain=True, vignette=True, w=1920, h=1080):
+                motion_blur=True, grain=True, vignette=True, w=1920, h=1080, crf=22):
     frames = max(2, int(round(secs * fps)))
     if grade in ("cold", "blood", "ash"):
         look = effects.horror_look(grade, motion_blur, grain=14 if grain else 0, vignette=vignette)
@@ -49,8 +49,28 @@ def render_clip(plate, out, secs, fps=30, zoom="in", amount=0.12, grade="warm", 
         look = effects.look(grade, motion_blur, grain, vignette)
     vf = effects.build([effects.ken_burns(zoom, amount, w, h, fps, frames, pan), look])
     _run([effects.ffmpeg_bin(), "-y", "-loop", "1", "-i", plate, "-t", f"{secs:.2f}",
-          "-vf", vf, "-c:v", "libx264", "-crf", "22", "-preset", "veryfast", "-tune", "grain",
+          "-vf", vf, "-c:v", "libx264", "-crf", str(crf), "-preset", "veryfast", "-tune", "grain",
           "-pix_fmt", "yuv420p", "-r", str(fps), out])
+
+
+def remix(spec, workdir):
+    """Sirf audio dobara banao (studio chain) aur maujooda video par chadha do."""
+    timings = json.load(open(os.path.join(workdir, "timings.json"), encoding="utf-8"))
+    total = max(t["start"] + t["dur"] + t.get("gap", 0.3) for t in timings.values())
+    cues = []
+    for i, sc in enumerate(spec["scenes"]):
+        t = timings[str(i)]
+        for c in sc.get("sfx", []):
+            cues.append((t["start"] + float(c.get("at", 0.0)), c["name"], float(c.get("gain", 0.30))))
+    mix = os.path.join(workdir, "mix.wav")
+    info = audio.master(os.path.join(workdir, "narration.wav"), cues, total, mix,
+                        music=spec.get("music", 0.22), reverb=spec.get("reverb", 0.18),
+                        lufs=spec.get("lufs", -16.0))
+    out = spec.get("out", os.path.join(workdir, "final.mp4"))
+    _run([effects.ffmpeg_bin(), "-y", "-i", os.path.join(workdir, "video.mp4"), "-i", mix,
+          "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+          "-shortest", out])
+    return {"out": out, **info}
 
 
 def build(spec, workdir):
@@ -73,13 +93,23 @@ def build(spec, workdir):
         t = timings[str(i)]
         secs = t["dur"] + t.get("gap", 0.3)
         plate = sc.get("image") or make_plate(sc, workdir, i)
-        out = os.path.join(workdir, f"clip{i:03d}.mp4")
-        render_clip(plate, out, secs, fps=fps, zoom=sc.get("zoom", "in" if i % 2 == 0 else "out"),
-                    amount=sc.get("amount", pace.get("zoom", 0.12)),
-                    grade=sc.get("grade", pace.get("grade", "warm")),
-                    pan=sc.get("pan", 0.0), motion_blur=sc.get("motion_blur", True),
-                    grain=sc.get("grain", True), vignette=sc.get("vignette", True))
-        clips.append(out)
+        n = max(1, int(sc.get("shots", 1)))
+        for k in range(n):
+            out = os.path.join(workdir, f"clip{i:03d}_{k}.mp4")
+            sub_secs = secs / n
+            if os.path.exists(out) and os.path.getsize(out) > 1000:
+                clips.append(out); continue   # already rendered
+            zoom = sc.get("zoom") or ("in" if (i + k) % 2 == 0 else "out")
+            if k:
+                zoom = "out" if zoom == "in" else "in"
+            pan = sc.get("pan", 0.0) + (0.012 if k % 2 else -0.012)
+            render_clip(plate, out, sub_secs, fps=fps, zoom=zoom,
+                        amount=sc.get("amount", pace.get("zoom", 0.12)) * (1.0 + 0.25 * k),
+                        grade=sc.get("grade", pace.get("grade", "warm")),
+                        pan=pan, motion_blur=sc.get("motion_blur", True),
+                        grain=sc.get("grain", True), vignette=sc.get("vignette", True),
+                        crf=int(spec.get("crf", 22)))
+            clips.append(out)
         for c in sc.get("sfx", []):
             cues.append((t["start"] + float(c.get("at", 0.0)), c["name"], float(c.get("gain", 0.30))))
 
