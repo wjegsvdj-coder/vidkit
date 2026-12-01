@@ -1,0 +1,21 @@
+{
+ "slug": "vidkit-demo",
+ "out": "out/demo.mp4",
+ "voice": "hi-IN-SwaraNeural",
+ "rate": "+0%",
+ "scenes": [
+  {"mood": "day", "trees": [[300, 900, 3.2, [58, 74, 48]]], "birds": true,
+   "cast": [{"x": 1180, "y": 1010, "h": 300, "opts": {"staff": true}},
+            {"kind": "child", "x": 1420, "y": 1030, "h": 190}],
+   "narration": "गाँव तीन महीने से प्यासा था, और हर दरवाज़ा बंद था।", "zoom": "in", "grade": "warm",
+   "sfx": [{"name": "birds", "at": 0.2, "gain": 0.16}]},
+  {"mood": "dusk", "sun": [420, 380, 300],
+   "cast": [{"x": 900, "y": 1000, "h": 320, "opts": {"turban": false}}],
+   "narration": "तभी एक मुसाफिर आया और उसने एक घूँट पानी माँगा।", "zoom": "out", "grade": "dusk",
+   "sfx": [{"name": "steps", "at": 0.1, "gain": 0.22}]},
+  {"mood": "night",
+   "cast": [{"x": 1000, "y": 1010, "h": 300, "opts": {"staff": true, "beard": true}}],
+   "narration": "उसी रात कुआँ फिर बोला, और सबने पानी भरा।", "zoom": "in", "grade": "night",
+   "sfx": [{"name": "bell", "at": 0.3, "gain": 0.26}]}
+ ]
+}

@@ -1,0 +1,9 @@
+numpy>=1.24
+pillow>=10.0
+soundfile>=0.12
+imageio-ffmpeg>=0.4.9
+edge-tts>=6.1.9
+uharfbuzz>=0.37
+freetype-py>=2.4
+# optional: moviepy for programmatic compositing
+moviepy>=1.0.3

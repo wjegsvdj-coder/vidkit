@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+work/
+out/
+*.wav
+*.mp4
