@@ -49,6 +49,32 @@ Pacing for horror: cuts every 1.5-2.5s, hook names the wrong thing inside 3s, on
 {"pacing": "horror", "views": 4200, "cta": false}
 ```
 
+## Content brain
+
+`vidkit.brain` is the ruleset the program is judged against — numbers, not vibes.
+
+| Rule | Value |
+|---|---|
+| Content line | horror-suspense-mystery long-form, 7-8 min, one episode = one question |
+| Fear dial | 0-5 scale, target **3**, max **4**, level 5 only once for max 2s |
+| Hook | **0-3s**, max **12 words**, must show a wrong detail + an unanswered question; never a greeting, channel name or "aaj hum dekhenge" |
+| Hook kinds | thing missing / thing in the wrong place / an answer from nobody / time running backwards / the dead returning |
+| Cuts | **1.5-2.5s**, never above **4s** |
+| Open loops | new question every **40-50s**, minimum **2** alive |
+| Pattern interrupt | every **20-30s**: sound gap, light flicker, angle change, 0.4s silence, whisper |
+| Viewer question | every **60-90s** |
+| Silence | max **0.6s**; narration covers **88-92%** of runtime |
+| Speech rate | **2.4-2.6** words per second |
+| End hook | last **12-20s**, a new question, the old one half-open, final line under **14 words** |
+| Never | gore, harm to children or animals, real people, mocking religion, moral-story format, Shorts, any CTA below 10k views |
+
+```bash
+python -m vidkit brain                     # print every rule
+python -m vidkit check examples/suspense.json --seconds 19.5 --views 4200
+```
+
+`check` scores a spec 0-100 and exits non-zero below 70, so a weak script cannot slip through.
+
 ## Install
 
 ```bash
