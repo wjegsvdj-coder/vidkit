@@ -73,7 +73,43 @@ def bgm(dur):
     return (out[:int(dur * SR)] * 0.5).astype(np.float32)
 
 
-SFX = {"bell": bell, "steps": steps, "splash": splash, "creak": creak, "birds": birds}
+def drone(dur=4.0, f0=48.0):
+    t = _t(dur)
+    sig = (np.sin(2*np.pi*f0*t) * 0.5 + np.sin(2*np.pi*f0*1.5*t) * 0.28
+           + np.sin(2*np.pi*f0*2.02*t) * 0.14)
+    trem = 0.7 + 0.3*np.sin(2*np.pi*0.18*t)
+    return (sig * trem * _env(len(t), 0.4, 0.8) * 0.5).astype(np.float32)
+
+
+def whisper(dur=1.8):
+    r = np.random.default_rng(17)
+    t = _t(dur)
+    noise = r.normal(0, 1, len(t))
+    band = np.convolve(noise, np.hanning(9)/4.5, mode="same")
+    mod = 0.5 + 0.5*np.sin(2*np.pi*3.2*t + np.sin(2*np.pi*0.7*t))
+    return (band * mod * _env(len(t), 0.15, 0.5) * 0.5).astype(np.float32)
+
+
+def heartbeat(dur=1.6):
+    t = _t(dur)
+    sig = np.zeros_like(t)
+    for at, g in ((0.0, 1.0), (0.28, 0.7)):
+        i = int(at*SR); n = int(0.18*SR)
+        seg = np.sin(2*np.pi*62*_t(0.18)) * np.exp(-16*_t(0.18)) * g
+        sig[i:i+n] += seg[:len(sig[i:i+n])]
+    return (sig * 0.9).astype(np.float32)
+
+
+def wind(dur=3.0):
+    r = np.random.default_rng(23)
+    t = _t(dur)
+    noise = r.normal(0, 1, len(t))
+    band = np.convolve(noise, np.hanning(31)/15.5, mode="same")
+    gust = 0.45 + 0.55*np.abs(np.sin(2*np.pi*0.22*t))
+    return (band * gust * _env(len(t), 0.5, 0.9) * 0.6).astype(np.float32)
+
+
+SFX = {"drone": drone, "whisper": whisper, "heartbeat": heartbeat, "wind": wind, "bell": bell, "steps": steps, "splash": splash, "creak": creak, "birds": birds}
 
 
 def _duck(narr):

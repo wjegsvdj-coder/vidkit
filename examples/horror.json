@@ -1,0 +1,19 @@
+{
+ "slug": "horror-demo",
+ "out": "out/horror_demo.mp4",
+ "voice": "hi-IN-SwaraNeural",
+ "rate": "-4%",
+ "gap": 0.38,
+ "music": 0.26,
+ "scenes": [
+  {"style": "horror", "mood": "moon", "trees": [[380, 1000, 3.4]], "fog": 0.5,
+   "narration": "उस रात गाँव का कुआँ पहली बार बोला था।", "zoom": "in", "grade": "cold", "amount": 0.16,
+   "sfx": [{"name": "wind", "at": 0.1, "gain": 0.3}, {"name": "drone", "at": 0.0, "gain": 0.16}]},
+  {"style": "horror", "mood": "fog", "trees": [[1500, 1010, 3.0]], "figures": [[700, 1010, 300, true]], "fog": 0.7,
+   "narration": "कोई कुएँ के पास खड़ा था, और उसके पैर ज़मीन पर नहीं थे।", "zoom": "out", "grade": "cold",
+   "sfx": [{"name": "heartbeat", "at": 0.2, "gain": 0.28}, {"name": "creak", "at": 1.4, "gain": 0.2}]},
+  {"style": "horror", "mood": "dark", "fog": 0.8,
+   "narration": "जब तक रामू ने दीया जलाया, वो गायब हो चुका था।", "zoom": "in", "grade": "ash", "amount": 0.2,
+   "sfx": [{"name": "whisper", "at": 0.3, "gain": 0.34}, {"name": "bell", "at": 2.0, "gain": 0.2}]}
+ ]
+}

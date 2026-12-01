@@ -15,6 +15,24 @@ Code-only video production kit for Hindi story videos. **No AI images, no stock 
 | `edit` | timeline -> per-scene clips -> concat -> mux | ffmpeg |
 | `cli` | one command build | argparse |
 
+## Horror pack
+
+`vidkit.horror` adds the horror line on top of the same engine:
+
+* moods `moon fog dark`, dead trees with recursive branches, drifting fog layers, cold moonlight
+* silhouettes with faint eye glow, `scare_frame` for a jolt
+* grades `cold blood ash`, `flicker()` (light stutter), heavier grain, `vignette=PI/3.4`
+* horror audio: `drone`, `whisper`, `heartbeat`, `wind` (plus bell, steps, splash, creak, birds)
+
+```json
+{"style": "horror", "mood": "fog", "trees": [[1500, 1010, 3.0]],
+ "figures": [[700, 1010, 300, true]], "fog": 0.7,
+ "narration": "...", "zoom": "out", "grade": "cold",
+ "sfx": [{"name": "heartbeat", "at": 0.2, "gain": 0.28}]}
+```
+
+Pacing for horror: cuts every 1.5-2.5s, hook names the wrong thing inside 3s, one scare, one unresolved thread at the end.
+
 ## Install
 
 ```bash

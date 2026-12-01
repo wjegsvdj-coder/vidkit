@@ -3,7 +3,7 @@ import json
 import os
 import subprocess
 
-from . import audio, effects, scenes
+from . import audio, effects, horror, scenes
 
 
 def _run(cmd):
@@ -15,6 +15,12 @@ def _run(cmd):
 def make_plate(spec_scene, workdir, idx):
     path = os.path.join(workdir, f"plate{idx:03d}.png")
     if os.path.exists(path):
+        return path
+    if spec_scene.get("style") == "horror":
+        horror.plate(path, mood=spec_scene.get("mood", "moon"), seed=spec_scene.get("seed", 11 + idx),
+                     trees=spec_scene.get("trees", ()), figures=spec_scene.get("figures", ()),
+                     fog_density=spec_scene.get("fog", 0.55),
+                     moon_at=spec_scene.get("moon", (1500, 280, 90)))
         return path
     im = scenes.plate(path, mood=spec_scene.get("mood", "day"),
                       seed=spec_scene.get("seed", 7 + idx),
@@ -37,10 +43,13 @@ def make_plate(spec_scene, workdir, idx):
 def render_clip(plate, out, secs, fps=30, zoom="in", amount=0.12, grade="warm", pan=0.0,
                 motion_blur=True, grain=True, vignette=True, w=1920, h=1080):
     frames = max(2, int(round(secs * fps)))
-    vf = effects.build([effects.ken_burns(zoom, amount, w, h, fps, frames, pan),
-                        effects.look(grade, motion_blur, grain, vignette)])
+    if grade in ("cold", "blood", "ash"):
+        look = effects.horror_look(grade, motion_blur, grain=14 if grain else 0, vignette=vignette)
+    else:
+        look = effects.look(grade, motion_blur, grain, vignette)
+    vf = effects.build([effects.ken_burns(zoom, amount, w, h, fps, frames, pan), look])
     _run([effects.ffmpeg_bin(), "-y", "-loop", "1", "-i", plate, "-t", f"{secs:.2f}",
-          "-vf", vf, "-c:v", "libx264", "-crf", "19", "-preset", "veryfast",
+          "-vf", vf, "-c:v", "libx264", "-crf", "22", "-preset", "veryfast", "-tune", "grain",
           "-pix_fmt", "yuv420p", "-r", str(fps), out])
 
 

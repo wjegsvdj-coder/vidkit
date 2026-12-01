@@ -10,6 +10,12 @@ def ffmpeg_bin():
     return FF
 
 
+HORROR = {
+    "cold":   "eq=saturation=0.72:gamma=0.94:contrast=1.12,colorbalance=bs=.12:rs=-.06",
+    "blood":  "eq=saturation=0.86:gamma=0.90:contrast=1.16,colorbalance=rs=.10:bs=-.04",
+    "ash":    "eq=saturation=0.55:gamma=0.96:contrast=1.10,colorbalance=bs=.06",
+}
+
 GRADE = {
     "warm":  "eq=saturation=1.10:gamma=1.02,colorbalance=rs=.03:bs=-.04",
     "day":   "eq=saturation=1.04",
@@ -39,6 +45,32 @@ def look(grade="warm", motion_blur=True, grain=True, vignette=True):
     if vignette:
         parts.append("vignette=PI/5")
     parts.append("unsharp=3:3:0.35")
+    return ",".join(parts)
+
+
+def flicker(strength=0.10, seed=3):
+    """Bijli ki tarah halka kaanpna — horror ka sabse sasta asar."""
+    return (f"eq=brightness='0.02*sin(t*37)+{strength}*random(1)'")
+
+
+def shake(amp=0.010, seed=5):
+    """Haath se pakde camera jaisa halka shake (zoompan ke andar)."""
+    return (f"crop=iw*{1-amp}:ih*{1-amp}:"
+            f"(iw-ow)/2+{amp}*iw*sin(t*7):(ih-oh)/2+{amp}*ih*cos(t*5.3),"
+            f"scale=iw/{1-amp}:-1")
+
+
+def horror_look(grade="cold", motion_blur=True, grain=14, vignette=True, flick=True):
+    parts = [HORROR.get(grade, HORROR["cold"])]
+    if motion_blur:
+        parts.append("tmix=frames=2:weights='1 1'")
+    if grain:
+        parts.append(f"noise=alls={grain}:allf=t+u")
+    if flick:
+        parts.append(flicker())
+    if vignette:
+        parts.append("vignette=PI/3.4")
+    parts.append("unsharp=3:3:0.45")
     return ",".join(parts)
 
 
