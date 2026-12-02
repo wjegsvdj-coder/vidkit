@@ -93,7 +93,20 @@ def scare_frame(im: Image.Image, amount=0.35, seed=2):
     return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
 
 
-def plate(path, mood="moon", seed=11, trees=(), figures=(), fog_density=0.55, moon_at=(1500, 280, 90)):
+def building(im, x=1024, w=760, h=430, wall=(58, 54, 58), door=(18, 16, 18), win=(196, 170, 110)):
+    """Dharamshala / haveli jaisa simple dhancha — raat me sirf silhoutte."""
+    d = ImageDraw.Draw(im)
+    top = im.height - h
+    d.rectangle([x - w // 2, top, x + w // 2, im.height], fill=wall)
+    d.rectangle([x - 40, im.height - h // 2 - 40, x + 40, im.height], fill=door)
+    for wx in (-260, 250):
+        d.rectangle([x + wx - 40, top + 90, x + wx + 40, top + 150], fill=win)
+    d.line([(x - w // 2, top), (x + w // 2, top)], fill=(24, 22, 26), width=8)
+    return im
+
+
+def plate(path, mood="moon", seed=11, trees=(), figures=(), fog_density=0.55,
+          moon_at=(1500, 280, 90), building_spec=None):
     im = scenes.plate(path, mood=mood, seed=seed, sun=None, trees=())
     if moon_at:
         im = moon(im, *moon_at)
@@ -102,6 +115,8 @@ def plate(path, mood="moon", seed=11, trees=(), figures=(), fog_density=0.55, mo
         dead_tree(d, t[0], t[1], t[2], tuple(t[3]) if len(t) > 3 else (16, 16, 20), seed=int(t[0]))
     for f in figures:
         silhouette(d, f[0], f[1], f[2], eyes=f[3] if len(f) > 3 else True)
+    if building_spec:
+        im = building(im, **building_spec)
     im = fog(im, density=fog_density, seed=seed + 3)
     im.save(path)
     return im

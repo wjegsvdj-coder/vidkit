@@ -3,7 +3,7 @@ import json
 import os
 import subprocess
 
-from . import audio, effects, horror, retention, scenes
+from . import audio, captions, effects, horror, retention, scenes
 
 
 def _run(cmd):
@@ -20,7 +20,8 @@ def make_plate(spec_scene, workdir, idx):
         horror.plate(path, mood=spec_scene.get("mood", "moon"), seed=spec_scene.get("seed", 11 + idx),
                      trees=spec_scene.get("trees", ()), figures=spec_scene.get("figures", ()),
                      fog_density=spec_scene.get("fog", 0.55),
-                     moon_at=spec_scene.get("moon", (1500, 280, 90)))
+                     moon_at=spec_scene.get("moon", (1500, 280, 90)),
+                     building_spec=spec_scene.get("building"))
         return path
     im = scenes.plate(path, mood=spec_scene.get("mood", "day"),
                       seed=spec_scene.get("seed", 7 + idx),
@@ -40,14 +41,34 @@ def make_plate(spec_scene, workdir, idx):
     return path
 
 
+def caption_png(text, path, w=1920, h=1080, px=64, bottom_frac=0.86):
+    """Devanagari caption PNG, 10% safe margins ke andar."""
+    from PIL import Image
+    import os as _os
+    font = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "assets", "NotoSansDevanagari.ttf")
+    im = captions.render_caption(text, font, px=px, max_w=int(w * 0.80))
+    canvas = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    canvas.alpha_composite(im, ((w - im.width) // 2, int(h * bottom_frac) - im.height // 2))
+    canvas.save(path)
+    return path
+
+
 def render_clip(plate, out, secs, fps=30, zoom="in", amount=0.12, grade="warm", pan=0.0,
-                motion_blur=True, grain=True, vignette=True, w=1920, h=1080, crf=22):
+                motion_blur=True, grain=True, vignette=True, w=1920, h=1080, crf=22,
+                caption=None):
     frames = max(2, int(round(secs * fps)))
     if grade in ("cold", "blood", "ash"):
         look = effects.horror_look(grade, motion_blur, grain=14 if grain else 0, vignette=vignette)
     else:
         look = effects.look(grade, motion_blur, grain, vignette)
     vf = effects.build([effects.ken_burns(zoom, amount, w, h, fps, frames, pan), look])
+    if caption:
+        cap = caption_png(caption, out.replace(".mp4", "_cap.png"), w=w, h=h)
+        _run([effects.ffmpeg_bin(), "-y", "-loop", "1", "-i", plate, "-i", cap,
+              "-filter_complex", f"[0:v]{vf}[bg];[bg][1:v]overlay=0:0:format=auto",
+              "-t", f"{secs:.2f}", "-c:v", "libx264", "-crf", str(crf), "-preset", "veryfast",
+              "-tune", "grain", "-pix_fmt", "yuv420p", "-r", str(fps), out])
+        return
     _run([effects.ffmpeg_bin(), "-y", "-loop", "1", "-i", plate, "-t", f"{secs:.2f}",
           "-vf", vf, "-c:v", "libx264", "-crf", str(crf), "-preset", "veryfast", "-tune", "grain",
           "-pix_fmt", "yuv420p", "-r", str(fps), out])
@@ -108,7 +129,8 @@ def build(spec, workdir):
                         grade=sc.get("grade", pace.get("grade", "warm")),
                         pan=pan, motion_blur=sc.get("motion_blur", True),
                         grain=sc.get("grain", True), vignette=sc.get("vignette", True),
-                        crf=int(spec.get("crf", 22)))
+                        crf=int(spec.get("crf", 22)),
+                        caption=sc.get("caption"))
             clips.append(out)
         for c in sc.get("sfx", []):
             cues.append((t["start"] + float(c.get("at", 0.0)), c["name"], float(c.get("gain", 0.30))))
@@ -126,8 +148,15 @@ def build(spec, workdir):
 
     out = spec.get("out", os.path.join(workdir, "final.mp4"))
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
-    _run([effects.ffmpeg_bin(), "-y", "-i", silent, "-i", mix, "-map", "0:v", "-map", "1:a",
-          "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out])
+    lift = spec.get("lift")
+    if lift:
+        _run([effects.ffmpeg_bin(), "-y", "-i", silent, "-i", mix, "-map", "0:v", "-map", "1:a",
+              "-vf", f"eq=brightness={lift}:gamma=1.04:saturation=1.04",
+              "-c:v", "libx264", "-crf", str(spec.get("crf", 22)), "-preset", "veryfast",
+              "-c:a", "aac", "-b:a", "192k", "-shortest", out])
+    else:
+        _run([effects.ffmpeg_bin(), "-y", "-i", silent, "-i", mix, "-map", "0:v", "-map", "1:a",
+              "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", out])
     warnings = retention.validate(spec, spec.get("views"))
     return {"out": out, "seconds": round(total, 2), "scenes": len(clips),
             "cta": bool(spec.get("cta")), "warnings": warnings, **info}

@@ -1,0 +1,2247 @@
+{
+ "slug": "kamra-number-9",
+ "out": "films/kamra9/out/kamra9.mp4",
+ "pacing": "horror",
+ "views": 0,
+ "cta": false,
+ "voice": "hi-IN-SwaraNeural",
+ "rate": "-4%",
+ "gap": 0.32,
+ "music": 0.22,
+ "crf": 26,
+ "seconds": 440,
+ "scenes": [
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.35,
+   "shots": 2,
+   "narration": "कमरे की चाबी मेरी जेब में थी, पर दरवाज़ा अंदर से बंद था।",
+   "caption": "कमरे की चाबी मेरी जेब में",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "wind",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.36,
+   "shots": 2,
+   "narration": "मैंने सोचा, शायद चौकीदार ने अंदर से बंद कर दिया होगा, पर खिड़की पर धूल जमी थी।",
+   "caption": "मैंने सोचा, शायद चौकीदार ने अंदर",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "wind",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.36,
+   "shots": 2,
+   "narration": "धूल इतनी थी कि लगा कमरा बरसों से बंद है, फिर अंदर से आवाज़ किसने दी?",
+   "caption": "धूल इतनी थी कि लगा कमरा",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "wind",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.37,
+   "shots": 2,
+   "narration": "मैंने एक बार खटखटाया, और अंदर से किसी ने दो बार खटखटाया।",
+   "caption": "मैंने एक बार खटखटाया, और अंदर",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "wind",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.38,
+   "shots": 2,
+   "narration": "उस रात सड़क किनारे वाला पुराना धर्मशाला खाली था, सिर्फ़ एक चौकीदार था।",
+   "caption": "उस रात सड़क किनारे वाला पुराना",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "wind",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.38,
+   "shots": 2,
+   "narration": "चौकीदार ने कहा, नौ नंबर कमरा खाली है, चाबी ले जाओ।",
+   "caption": "चौकीदार ने कहा, नौ नंबर कमरा",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.39,
+   "shots": 2,
+   "narration": "बिजली की तार टूटी थी, फिर भी बल्ब जल रहा था, और हल्का गुनगुनाता था।",
+   "caption": "बिजली की तार टूटी थी, फिर",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.4,
+   "shots": 2,
+   "narration": "मैंने पानी माँगा, चौकीदार ने कहा, नल आज नहीं चलेगा, और मुझे अपनी बोतल दी।",
+   "caption": "मैंने पानी माँगा, चौकीदार ने कहा,",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.4,
+   "shots": 2,
+   "narration": "बोतल पर नाम लिखा था, और वो नाम मेरा था, हालाँकि मैंने वो बोतल आज नहीं भरी।",
+   "caption": "बोतल पर नाम लिखा था, और",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.41,
+   "shots": 2,
+   "narration": "मैंने चौकीदार से पूछा, ये बोतल किसकी है, और उसने कहा, आपकी, आप कल छोड़ गए थे।",
+   "caption": "मैंने चौकीदार से पूछा, ये बोतल",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.42,
+   "shots": 2,
+   "narration": "कमरे में एक चारपाई थी, एक टूटी कुर्सी, और दीवार पर नौ का नंबर।",
+   "caption": "कमरे में एक चारपाई थी, एक",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.42,
+   "shots": 2,
+   "narration": "मैंने अपना बैग चारपाई पर रखा, और बाहर हाथ मुँह धोने गया।",
+   "caption": "मैंने अपना बैग चारपाई पर रखा,",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.43,
+   "shots": 2,
+   "narration": "लौटा तो बैग फर्श पर था, और चारपाई पर कोई बैठा हुआ था।",
+   "caption": "लौटा तो बैग फर्श पर था,",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.44,
+   "shots": 2,
+   "narration": "मैंने लाइट जलाई, चारपाई खाली थी, पर उस पर गड्ढा बना हुआ था।",
+   "caption": "मैंने लाइट जलाई, चारपाई खाली थी,",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.44,
+   "shots": 2,
+   "narration": "रात दो बजे मुझे लगा कि कोई मेरा नाम पुकार रहा है, बाहर से।",
+   "caption": "रात दो बजे मुझे लगा कि",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.45,
+   "shots": 2,
+   "narration": "गलियारे के आख़िर में एक दरवाज़ा था, जिस पर ताला बाहर से लगा था।",
+   "caption": "गलियारे के आख़िर में एक दरवाज़ा",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.46,
+   "shots": 2,
+   "narration": "उस दरवाज़े के नीचे से रोशनी आ रही थी, और अंदर कोई टहल रहा था।",
+   "caption": "उस दरवाज़े के नीचे से रोशनी",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.46,
+   "shots": 2,
+   "narration": "मैंने चौकीदार से पूछा, उस कमरे में कौन है, और उसने कहा, कोई नहीं, वो कमरा बंद है।",
+   "caption": "मैंने चौकीदार से पूछा, उस कमरे",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.47,
+   "shots": 2,
+   "narration": "रात में मैंने वो दरवाज़ा खुला देखा, और अंदर मेरा ही बैग रखा था।",
+   "caption": "रात में मैंने वो दरवाज़ा खुला",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.47,
+   "shots": 2,
+   "narration": "मैंने बैग उठाया, और उसके अंदर मेरी चीज़ें नहीं, किसी और के कपड़े थे।",
+   "caption": "मैंने बैग उठाया, और उसके अंदर",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.48,
+   "shots": 2,
+   "narration": "मैंने दरवाज़ा खोला, गलियारा खाली था, और दीवार पर गीला हाथ का निशान था।",
+   "caption": "मैंने दरवाज़ा खोला, गलियारा खाली था,",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.49,
+   "shots": 2,
+   "narration": "सुबह चौकीदार ने कहा, रात में आप बाहर क्यों खड़े थे, दो घंटे तक।",
+   "caption": "सुबह चौकीदार ने कहा, रात में",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.49,
+   "shots": 2,
+   "narration": "मैंने कहा, मैं तो सो रहा था, और उसने मेरी तरफ देखा, फिर चुप हो गया।",
+   "caption": "मैंने कहा, मैं तो सो रहा",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.5,
+   "shots": 2,
+   "narration": "उस दिन मैंने देखा कि मेरी घड़ी का वक़्त सुबह के बजाय रात दिखा रहा था।",
+   "caption": "उस दिन मैंने देखा कि मेरी",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "creak",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.51,
+   "shots": 2,
+   "narration": "मैंने सोचा, चौकीदार ही सब कर रहा है, वो मुझे डराना चाहता है।",
+   "caption": "मैंने सोचा, चौकीदार ही सब कर",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "trees": [],
+   "figures": [],
+   "fog": 0.51,
+   "shots": 2,
+   "narration": "मैंने सोचा, ये सब चौकीदार का धंधा है, वो मुसाफिरों को लूटता है।",
+   "caption": "मैंने सोचा, ये सब चौकीदार का",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.52,
+   "shots": 2,
+   "narration": "मैंने कुर्सी दरवाज़े के सामने रखी, और आँखें खुली रखीं।",
+   "caption": "मैंने कुर्सी दरवाज़े के सामने रखी,",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "drone",
+     "at": 0.2,
+     "gain": 0.16
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.53,
+   "shots": 2,
+   "narration": "तीन बजे दरवाज़े की चाबी अंदर से घूमी, और कमरा ठंडा हो गया।",
+   "caption": "तीन बजे दरवाज़े की चाबी अंदर",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "drone",
+     "at": 0.2,
+     "gain": 0.16
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.53,
+   "shots": 2,
+   "narration": "मैंने देखा कि मेरा बैग अपने आप खुल रहा है, और कपड़े बाहर निकल रहे हैं।",
+   "caption": "मैंने देखा कि मेरा बैग अपने",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "drone",
+     "at": 0.2,
+     "gain": 0.16
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.54,
+   "shots": 2,
+   "narration": "कपड़े खुद तह होकर चारपाई पर रखे जा रहे थे, जैसे कोई उन्हें रख रहा हो।",
+   "caption": "कपड़े खुद तह होकर चारपाई पर",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "drone",
+     "at": 0.2,
+     "gain": 0.16
+    },
+    {
+     "name": "heartbeat",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.55,
+   "shots": 2,
+   "narration": "मैंने उस चीज़ को देखने की कोशिश की, पर वहाँ कोई नहीं था।",
+   "caption": "मैंने उस चीज़ को देखने की",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.55,
+   "shots": 2,
+   "narration": "मैंने अपने हाथ देखे, और उनमें मेरी ही अँगूठी नहीं थी, बल्कि उसकी जगह एक निशान था।",
+   "caption": "मैंने अपने हाथ देखे, और उनमें",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.56,
+   "shots": 2,
+   "narration": "निशान ठीक वैसा था जैसा उस दरवाज़े पर लगा था, जो बाहर से बंद था।",
+   "caption": "निशान ठीक वैसा था जैसा उस",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.57,
+   "shots": 2,
+   "narration": "मैंने दरवाज़ा खोला, और उस पर मेरा हाथ चिपक गया, जैसे दीवार गीली हो।",
+   "caption": "मैंने दरवाज़ा खोला, और उस पर",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.57,
+   "shots": 2,
+   "narration": "मैंने हाथ खींचा, और दरवाज़े पर मेरी हथेली का निशान छप गया, अंदर की तरफ से।",
+   "caption": "मैंने हाथ खींचा, और दरवाज़े पर",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.58,
+   "shots": 2,
+   "narration": "बस मेरे ही हाथ हिल रहे थे, और मैं उन्हें रोक नहीं पा रहा था।",
+   "caption": "बस मेरे ही हाथ हिल रहे",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.59,
+   "shots": 2,
+   "narration": "मैंने अपनी आवाज़ में कहा, नौ नंबर कमरा खाली है, चाबी ले जाओ।",
+   "caption": "मैंने अपनी आवाज़ में कहा, नौ",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.59,
+   "shots": 2,
+   "narration": "और मुझे समझ आया कि पिछली रात जो हुआ, वो मेरे साथ नहीं, मेरे ज़रिए हुआ।",
+   "caption": "और मुझे समझ आया कि पिछली",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "trees": [],
+   "figures": [],
+   "fog": 0.6,
+   "shots": 2,
+   "narration": "कमरा मुझे नहीं डरा रहा था, कमरा मुझसे काम करवा रहा था।",
+   "caption": "कमरा मुझे नहीं डरा रहा था,",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "bell",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.61,
+   "shots": 2,
+   "narration": "सुबह मैंने बाहर जाने की कोशिश की, और सड़क वहीं थी, पर धर्मशाला दूसरा था।",
+   "caption": "सुबह मैंने बाहर जाने की कोशिश",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "whisper",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.61,
+   "shots": 2,
+   "narration": "मैंने सारे कमरों के दरवाज़े खोले, और हर कमरे में एक चारपाई थी, और एक बैग।",
+   "caption": "मैंने सारे कमरों के दरवाज़े खोले,",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "whisper",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.62,
+   "shots": 2,
+   "narration": "हर बैग पर एक नाम लिखा था, और हर नाम मेरा था, अलग-अलग सालों का।",
+   "caption": "हर बैग पर एक नाम लिखा",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "whisper",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.63,
+   "shots": 2,
+   "narration": "आख़िरी कमरे में एक आईना था, और उसमें मैं खड़ा था, पर मैं वहाँ नहीं था।",
+   "caption": "आख़िरी कमरे में एक आईना था,",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "whisper",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.63,
+   "shots": 2,
+   "narration": "आईने वाले ने मेरी तरफ देखा, और अपना हाथ उठाकर दीवार पर नंबर लिखा, ग्यारह।",
+   "caption": "आईने वाले ने मेरी तरफ देखा,",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "whisper",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.64,
+   "shots": 2,
+   "narration": "नाम वही, दीवारें वही, पर दीवार पर नंबर नौ की जगह दस लिखा था।",
+   "caption": "नाम वही, दीवारें वही, पर दीवार",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "whisper",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.65,
+   "shots": 2,
+   "narration": "चौकीदार वही था, और उसने मुझे ऐसे देखा जैसे मुझे पहली बार देखा हो।",
+   "caption": "चौकीदार वही था, और उसने मुझे",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "whisper",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.65,
+   "shots": 2,
+   "narration": "उसने कहा, दस नंबर कमरा खाली है, चाबी ले जाओ।",
+   "caption": "उसने कहा, दस नंबर कमरा खाली",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "whisper",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "fog",
+   "grade": "ash",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.66,
+   "shots": 2,
+   "narration": "मैंने कहा, मैं यहाँ पहले से रह रहा हूँ, और उसने कहा, नहीं साहब, आप आज आए हैं।",
+   "caption": "मैंने कहा, मैं यहाँ पहले से",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "whisper",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.67,
+   "shots": 2,
+   "narration": "मैं कमरे में लौटा, और सब कुछ नया लग रहा था।",
+   "caption": "मैं कमरे में लौटा, और सब",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.67,
+   "shots": 2,
+   "narration": "मैं उस कमरे से बाहर आया, और आँगन में बैठ गया।",
+   "caption": "मैं उस कमरे से बाहर आया,",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.68,
+   "shots": 2,
+   "narration": "हवा ठंडी थी, और दूर किसी के घर से रेडियो बज रहा था।",
+   "caption": "हवा ठंडी थी, और दूर किसी",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.69,
+   "shots": 2,
+   "narration": "मैंने सोचा, सुबह होते ही मैं बस पकड़ूँगा, और ये सब भूल जाऊँगा।",
+   "caption": "मैंने सोचा, सुबह होते ही मैं",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.69,
+   "shots": 2,
+   "narration": "मैंने अपनी जेब में हाथ डाला, और चाबी निकली, नौ नंबर की, जो मैंने लौटा दी थी।",
+   "caption": "मैंने अपनी जेब में हाथ डाला,",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.7,
+   "shots": 2,
+   "narration": "चारपाई पर चादर ताज़ी थी, और मेरा बैग वहीं रखा था, जैसे मैंने रखा हो।",
+   "caption": "चारपाई पर चादर ताज़ी थी, और",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.71,
+   "shots": 2,
+   "narration": "मैंने सोचा, शायद थकान की वजह से सब भ्रम था।",
+   "caption": "मैंने सोचा, शायद थकान की वजह",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "moon",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.71,
+   "shots": 2,
+   "narration": "मैं सो गया, और नींद में मुझे अपनी ही आवाज़ सुनाई दी, जो किसी और से बात कर रही थी।",
+   "caption": "मैं सो गया, और नींद में",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "birds",
+     "at": 0.2,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.72,
+   "shots": 2,
+   "narration": "सुबह मैंने रजिस्टर खोला, और उसमें मेरा नाम पहले से लिखा था।",
+   "caption": "सुबह मैंने रजिस्टर खोला, और उसमें",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.72,
+   "shots": 2,
+   "narration": "मैंने चौकीदार को आवाज़ दी, और वो नहीं आया, सिर्फ़ उसकी टॉर्च जलती रही।",
+   "caption": "मैंने चौकीदार को आवाज़ दी, और",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [],
+   "figures": [],
+   "fog": 0.73,
+   "shots": 2,
+   "narration": "टॉर्च उठाई, तो हाथ में आई, और उस पर मेरा नाम खुदा था।",
+   "caption": "टॉर्च उठाई, तो हाथ में आई,",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [],
+   "figures": [],
+   "fog": 0.74,
+   "shots": 2,
+   "narration": "मैंने रजिस्टर के पन्ने पलटे, और हर पन्ने पर एक ही नाम था, और हर साल वही तारीख़।",
+   "caption": "मैंने रजिस्टर के पन्ने पलटे, और",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.74,
+   "shots": 2,
+   "narration": "आख़िरी पन्ने पर स्याही अभी गीली थी, और उसमें मेरा आज का नाम लिखा जा रहा था।",
+   "caption": "आख़िरी पन्ने पर स्याही अभी गीली",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [],
+   "figures": [],
+   "fog": 0.75,
+   "shots": 2,
+   "narration": "तारीख़ बीस साल पुरानी थी, और साइन भी मेरा था।",
+   "caption": "तारीख़ बीस साल पुरानी थी, और",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [],
+   "figures": [],
+   "fog": 0.76,
+   "shots": 2,
+   "narration": "मैंने चौकीदार से पूछा, ये क्या है, और उसने कहा, साहब, आप बीस साल से यहीं हैं।",
+   "caption": "मैंने चौकीदार से पूछा, ये क्या",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.76,
+   "shots": 2,
+   "narration": "मैंने कहा, मैं तो कल आया था, और उसने आईना दिया।",
+   "caption": "मैंने कहा, मैं तो कल आया",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "blood",
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.77,
+   "shots": 2,
+   "narration": "आईने में मेरा चेहरा था, पर आँखें थीं, जो बीस साल से जाग रही थीं।",
+   "caption": "आईने में मेरा चेहरा था, पर",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "whisper",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "drone",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.78,
+   "shots": 2,
+   "narration": "मैंने आईना पलट दिया, और उसके पीछे दीवार पर लिखा था, नौ।",
+   "caption": "मैंने आईना पलट दिया, और उसके",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.78,
+   "shots": 2,
+   "narration": "मैंने रजिस्टर बंद किया, और कलम मेरे हाथ में थी, जो मैंने कभी उठाई नहीं।",
+   "caption": "मैंने रजिस्टर बंद किया, और कलम",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.79,
+   "shots": 2,
+   "narration": "दरवाज़े पर फिर खटखटा हुआ, और इस बार मैंने खुद जवाब दिया, अंदर से।",
+   "caption": "दरवाज़े पर फिर खटखटा हुआ, और",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.8,
+   "shots": 2,
+   "narration": "बाहर वाला बोला, भाई साहब, कमरा खाली है क्या, और मैंने कहा, हाँ, नौ नंबर खाली है।",
+   "caption": "बाहर वाला बोला, भाई साहब, कमरा",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.8,
+   "shots": 2,
+   "narration": "मैंने चाबी बढ़ाई, और उसने ली, और मेरे हाथ में एक और चाबी आ गई।",
+   "caption": "मैंने चाबी बढ़ाई, और उसने ली,",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.81,
+   "shots": 2,
+   "narration": "उस चाबी पर लिखा था, ग्यारह, और मुझे याद आया कि मैं आज ग्यारहवें साल में हूँ।",
+   "caption": "उस चाबी पर लिखा था, ग्यारह,",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.82,
+   "shots": 2,
+   "narration": "उस रात फिर दरवाज़े पर खटखटा हुआ, और अंदर से दो बार जवाब आया।",
+   "caption": "उस रात फिर दरवाज़े पर खटखटा",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.82,
+   "shots": 2,
+   "narration": "मैंने दरवाज़ा खोला, और बाहर एक नया मुसाफिर खड़ा था, बैग हाथ में।",
+   "caption": "मैंने दरवाज़ा खोला, और बाहर एक",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.83,
+   "shots": 2,
+   "narration": "उसने कहा, भाई साहब, कमरा खाली है क्या?",
+   "caption": "उसने कहा, भाई साहब, कमरा खाली",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [],
+   "fog": 0.84,
+   "shots": 2,
+   "narration": "और मैंने अपनी आवाज़ में कहा, हाँ, नौ नंबर खाली है, चाबी ले जाओ।",
+   "caption": "और मैंने अपनी आवाज़ में कहा,",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "fog": 0.84,
+   "shots": 2,
+   "narration": "उसने चाबी ली, और मैंने अपना बैग उठाया, और वो मेरे हाथ में नहीं आया।",
+   "caption": "उसने चाबी ली, और मैंने अपना",
+   "zoom": "out",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "style": "horror",
+   "mood": "dark",
+   "grade": "cold",
+   "building": {
+    "x": 1180,
+    "w": 760,
+    "h": 430
+   },
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "fog": 0.85,
+   "shots": 2,
+   "narration": "तभी मुझे समझ आया कि चौकीदार कभी था ही नहीं, और कमरा हर साल अपना चौकीदार बदलता है।",
+   "caption": "तभी मुझे समझ आया कि चौकीदार",
+   "zoom": "in",
+   "amount": 0.16,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "name": "wind",
+     "at": 1.0,
+     "gain": 0.22
+    }
+   ]
+  }
+ ],
+ "lift": 0.06
+}
