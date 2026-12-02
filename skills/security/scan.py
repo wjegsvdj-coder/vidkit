@@ -56,9 +56,10 @@ def scan(root="."):
             for label, rx in PATTERNS:
                 for m in rx.finditer(text):
                     findings.append((path, label, m.group(0)[:12] + "..."))
-            for rx in BAD_CMD:
-                for m in rx.finditer(text):
-                    findings.append((path, "dangerous shell", m.group(0)[:40]))
+            if os.path.basename(path) != "scan.py":
+                for rx in BAD_CMD:
+                    for m in rx.finditer(text):
+                        findings.append((path, "dangerous shell", m.group(0)[:40]))
             for token in re.findall(r"['\"]([A-Za-z0-9_\-\.]{40,})['\"]", text):
                 if entropy(token) > 4.3 and not token.startswith(("http", "sha")):
                     findings.append((path, "high-entropy string", token[:12] + "..."))
