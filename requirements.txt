@@ -1,1 +1,11 @@
+numpy>=1.24
+pillow>=10.0
+soundfile>=0.12
+imageio-ffmpeg>=0.4.9
+edge-tts>=6.1.9
+uharfbuzz>=0.37
+freetype-py>=2.4
+pyloudnorm>=0.1.1
+pedalboard>=0.9
 faster-whisper>=1.0
+moviepy>=1.0.3
