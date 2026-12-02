@@ -1,0 +1,27 @@
+name: vidkit CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Secret scan
+        run: python skills/security/scan.py .
+      - name: Module import check
+        run: python -c "import vidkit.edit, vidkit.brain, vidkit.retention, vidkit.horror, vidkit.inserts; print('ok')"
+      - name: Content brain rules
+        run: python -m vidkit brain > /dev/null
+      - name: Demo spec QA gate
+        run: python -m vidkit check examples/horror.json --views 0 --seconds 12
+      - name: Diagram build
+        run: python skills/diagram/pipeline.py docs/pipeline.svg
