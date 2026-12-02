@@ -3,7 +3,7 @@ import json
 import os
 import subprocess
 
-from . import audio, captions, effects, horror, retention, scenes
+from . import audio, captions, effects, horror, inserts, retention, scenes
 
 
 def _run(cmd):
@@ -39,6 +39,22 @@ def make_plate(spec_scene, workdir, idx):
             chars.person(d, c["x"], c["y"], c["h"], **opts)
     im.save(path)
     return path
+
+
+def caption_chunks(text, n):
+    """Ek line ko n caption hisson me todo — caption awaaz ke saath badle."""
+    w = text.split()
+    if n <= 1 or len(w) <= 3:
+        return [" ".join(w)] * max(1, n)
+    per = max(2, len(w) // n)
+    out = []
+    i = 0
+    while i < len(w):
+        out.append(" ".join(w[i:i + per]))
+        i += per
+    while len(out) < n:
+        out.append(out[-1])
+    return out[:n]
 
 
 def caption_png(text, path, w=1920, h=1080, px=64, bottom_frac=0.86):
@@ -113,7 +129,12 @@ def build(spec, workdir):
     for i, sc in enumerate(spec["scenes"]):
         t = timings[str(i)]
         secs = t["dur"] + t.get("gap", 0.3)
-        plate = sc.get("image") or make_plate(sc, workdir, i)
+        if sc.get("insert"):
+            plate = sc.get("image") or os.path.join(workdir, f"insert_{i:03d}_{sc['insert']}.png")
+            if not os.path.exists(plate):
+                inserts.make(sc["insert"], plate)
+        else:
+            plate = sc.get("image") or make_plate(sc, workdir, i)
         n = max(1, int(sc.get("shots", 1)))
         for k in range(n):
             out = os.path.join(workdir, f"clip{i:03d}_{k}.mp4")
@@ -130,7 +151,7 @@ def build(spec, workdir):
                         pan=pan, motion_blur=sc.get("motion_blur", True),
                         grain=sc.get("grain", True), vignette=sc.get("vignette", True),
                         crf=int(spec.get("crf", 22)),
-                        caption=sc.get("caption"))
+                        caption=(caption_chunks(sc["caption"], n)[k] if sc.get("caption") else None))
             clips.append(out)
         for c in sc.get("sfx", []):
             cues.append((t["start"] + float(c.get("at", 0.0)), c["name"], float(c.get("gain", 0.30))))

@@ -1,0 +1,315 @@
+{
+ "slug": "kamra9-excerpt",
+ "out": "films/kamra9/out/kamra9_v2_excerpt.mp4",
+ "pacing": "horror",
+ "views": 0,
+ "cta": false,
+ "voice": "hi-IN-SwaraNeural",
+ "rate": "-4%",
+ "gap": 0.3,
+ "music": 0.2,
+ "crf": 22,
+ "lift": 0.06,
+ "scenes": [
+  {
+   "narration": "कमरे की चाबी मेरी जेब में थी, पर दरवाज़ा अंदर से बंद था।",
+   "shots": 2,
+   "zoom": "in",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [
+    {
+     "name": "drone",
+     "at": 0.0,
+     "gain": 0.18
+    }
+   ],
+   "insert": "key",
+   "caption": "कमरे की चाबी मेरी जेब में थी,"
+  },
+  {
+   "narration": "मैंने सोचा, शायद चौकीदार ने अंदर से बंद कर दिया होगा, पर खिड़की पर धूल जमी थी।",
+   "shots": 2,
+   "zoom": "out",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [
+    {
+     "name": "drone",
+     "at": 0.0,
+     "gain": 0.18
+    }
+   ],
+   "insert": "door",
+   "caption": "मैंने सोचा, शायद चौकीदार ने अंदर से"
+  },
+  {
+   "narration": "धूल इतनी थी कि लगा कमरा बरसों से बंद है, फिर अंदर से आवाज़ किसने दी?",
+   "shots": 2,
+   "zoom": "in",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [],
+   "style": "horror",
+   "mood": "fog",
+   "fog": 0.5,
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "caption": "धूल इतनी थी कि लगा कमरा बरसों"
+  },
+  {
+   "narration": "मैंने एक बार खटखटाया, और अंदर से किसी ने दो बार खटखटाया।",
+   "shots": 2,
+   "zoom": "out",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.2
+    }
+   ],
+   "insert": "register",
+   "caption": "मैंने एक बार खटखटाया, और अंदर से"
+  },
+  {
+   "narration": "उस रात सड़क किनारे वाला पुराना धर्मशाला खाली था, सिर्फ़ एक चौकीदार था।",
+   "shots": 2,
+   "zoom": "in",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [],
+   "style": "horror",
+   "mood": "dark",
+   "fog": 0.5,
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "caption": "उस रात सड़क किनारे वाला पुराना धर्मशाला"
+  },
+  {
+   "narration": "चौकीदार ने कहा, नौ नंबर कमरा खाली है, चाबी ले जाओ।",
+   "shots": 2,
+   "zoom": "out",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [],
+   "style": "horror",
+   "mood": "dark",
+   "fog": 0.5,
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "caption": "चौकीदार ने कहा, नौ नंबर कमरा खाली"
+  },
+  {
+   "narration": "बिजली की तार टूटी थी, फिर भी बल्ब जल रहा था, और हल्का गुनगुनाता था।",
+   "shots": 2,
+   "zoom": "in",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.2
+    }
+   ],
+   "style": "horror",
+   "mood": "fog",
+   "fog": 0.5,
+   "trees": [],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "caption": "बिजली की तार टूटी थी, फिर भी"
+  },
+  {
+   "narration": "मैंने पानी माँगा, चौकीदार ने कहा, नल आज नहीं चलेगा, और मुझे अपनी बोतल दी।",
+   "shots": 2,
+   "zoom": "out",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [],
+   "insert": "lamp",
+   "caption": "मैंने पानी माँगा, चौकीदार ने कहा, नल"
+  },
+  {
+   "narration": "बोतल पर नाम लिखा था, और वो नाम मेरा था, हालाँकि मैंने वो बोतल आज नहीं भरी।",
+   "shots": 2,
+   "zoom": "in",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "gain": 0.3
+    },
+    {
+     "name": "wind",
+     "at": 0.0,
+     "gain": 0.24
+    }
+   ],
+   "insert": "clock",
+   "caption": "बोतल पर नाम लिखा था, और वो"
+  },
+  {
+   "narration": "मैंने चौकीदार से पूछा, ये बोतल किसकी है, और उसने कहा, आपकी, आप कल छोड़ गए थे।",
+   "shots": 2,
+   "zoom": "out",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [
+    {
+     "name": "creak",
+     "at": 0.3,
+     "gain": 0.28
+    },
+    {
+     "name": "whisper",
+     "at": 1.2,
+     "gain": 0.26
+    }
+   ],
+   "insert": "footprint",
+   "caption": "मैंने चौकीदार से पूछा, ये बोतल किसकी"
+  },
+  {
+   "narration": "कमरे में एक चारपाई थी, एक टूटी कुर्सी, और दीवार पर नौ का नंबर।",
+   "shots": 2,
+   "zoom": "in",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [],
+   "style": "horror",
+   "mood": "dark",
+   "fog": 0.5,
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "caption": "कमरे में एक चारपाई थी, एक टूटी"
+  },
+  {
+   "narration": "मैंने अपना बैग चारपाई पर रखा, और बाहर हाथ मुँह धोने गया।",
+   "shots": 2,
+   "zoom": "out",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [],
+   "style": "horror",
+   "mood": "fog",
+   "fog": 0.5,
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [],
+   "caption": "मैंने अपना बैग चारपाई पर रखा, और"
+  },
+  {
+   "narration": "लौटा तो बैग फर्श पर था, और चारपाई पर कोई बैठा हुआ था।",
+   "shots": 2,
+   "zoom": "in",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.2
+    }
+   ],
+   "insert": "door",
+   "caption": "लौटा तो बैग फर्श पर था, और"
+  },
+  {
+   "narration": "मैंने लाइट जलाई, चारपाई खाली थी, पर उस पर गड्ढा बना हुआ था।",
+   "shots": 2,
+   "zoom": "out",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [],
+   "style": "horror",
+   "mood": "dark",
+   "fog": 0.5,
+   "trees": [
+    [
+     1650,
+     1010,
+     2.6
+    ]
+   ],
+   "figures": [
+    [
+     420,
+     1015,
+     300,
+     true
+    ]
+   ],
+   "caption": "मैंने लाइट जलाई, चारपाई खाली थी, पर"
+  },
+  {
+   "narration": "रात दो बजे मुझे लगा कि कोई मेरा नाम पुकार रहा है, बाहर से।",
+   "shots": 2,
+   "zoom": "in",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [],
+   "insert": "mirror",
+   "caption": "रात दो बजे मुझे लगा कि कोई"
+  },
+  {
+   "narration": "गलियारे के आख़िर में एक दरवाज़ा था, जिस पर ताला बाहर से लगा था।",
+   "shots": 2,
+   "zoom": "out",
+   "amount": 0.18,
+   "grade": "cold",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "gain": 0.2
+    }
+   ],
+   "style": "horror",
+   "mood": "moon",
+   "fog": 0.5,
+   "trees": [],
+   "figures": [],
+   "caption": "गलियारे के आख़िर में एक दरवाज़ा था,"
+  }
+ ]
+}
