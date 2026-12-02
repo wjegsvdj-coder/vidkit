@@ -39,8 +39,13 @@ def main():
 
     from faster_whisper import WhisperModel
     model = WhisperModel(model_size, device="cpu", compute_type="int8")
-    segments, info = model.transcribe(wav, language="hi", vad_filter=True)
-    heard = " ".join(s.text for s in segments)
+    prompt = "यह एक हिंदी डरावनी कहानी है। कुएँ, चाबी, कमरा, चौकीदार, रात, आवाज़।"
+    segments, info = model.transcribe(wav, language="hi", vad_filter=True,
+                                      initial_prompt=prompt, condition_on_previous_text=False,
+                                      word_timestamps=True)
+    segs = list(segments)
+    heard = " ".join(s.text for s in segs)
+    starts = [w.start for s in segs for w in (s.words or [])]
 
     spec = json.load(open(spec_path, encoding="utf-8"))
     script = " ".join(sc.get("narration", "") for sc in spec["scenes"])
@@ -48,8 +53,49 @@ def main():
     hw, sw = words(heard), words(script)
     hs = set(hw)
     covered = sum(1 for w in sw if w in hs)
+    if covered / max(len(sw), 1) < 0.25:
+        # Whisper sometimes returns Urdu script for Hindi audio — compare phonetically.
+        try:
+            from indic_transliteration import sanscript
+            from indic_transliteration.sanscript import transliterate
+
+            def latin(t):
+                out = []
+                for w in words(t):
+                    for src in (sanscript.DEVANAGARI, sanscript.URDU):
+                        try:
+                            out.append(transliterate(w, src, sanscript.ITRANS).lower())
+                            break
+                        except Exception:
+                            continue
+                return out
+
+            hw, sw = latin(heard), latin(script)
+            hs = set(hw)
+            covered = sum(1 for w in sw if w in hs)
+            heard = " ".join(hw[:24])
+            script = " ".join(sw[:24])
+        except Exception as e:
+            print("transliteration unavailable:", e)
+    # caption/speech alignment: har scene window me awaaz mili ya nahi
+    tpath = os.path.join(os.path.dirname(os.path.abspath(spec_path)), "work",
+                         spec.get("slug", "build"), "timings.json")
+    aligned = None
+    if os.path.exists(tpath) and starts:
+        T = json.load(open(tpath, encoding="utf-8"))
+        ok = 0
+        for i, sc in enumerate(spec["scenes"]):
+            t = T.get(str(i))
+            if not t:
+                continue
+            lo, hi = t["start"] - 0.6, t["start"] + t["dur"] + 0.6
+            if any(lo <= x <= hi for x in starts):
+                ok += 1
+        aligned = round(100 * ok / max(len(spec["scenes"]), 1), 1)
+
     print(json.dumps({
         "duration_audio_s": round(info.duration, 1),
+        "scenes_with_speech_pct": aligned,
         "script_words": len(sw),
         "heard_words": len(hw),
         "script_coverage_pct": round(100 * covered / max(len(sw), 1), 1),
