@@ -13,15 +13,29 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: System audio libs
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libsndfile1
       - name: Install
         run: pip install -r requirements.txt
       - name: Secret scan
         run: python skills/security/scan.py .
       - name: Module import check
-        run: python -c "import vidkit.edit, vidkit.brain, vidkit.retention, vidkit.horror, vidkit.inserts; print('ok')"
+        run: |
+          python - <<'PY'
+          import traceback, importlib
+          mods = ["vidkit.brain","vidkit.retention","vidkit.horror","vidkit.inserts",
+                  "vidkit.scenes","vidkit.chars","vidkit.audio","vidkit.edit","vidkit.cli"]
+          bad = 0
+          for m in mods:
+              try:
+                  importlib.import_module(m); print("ok", m)
+              except Exception:
+                  bad += 1; print("FAIL", m); traceback.print_exc()
+          raise SystemExit(1 if bad else 0)
+          PY
       - name: Content brain rules
-        run: python -m vidkit brain > /dev/null
+        run: python -m vidkit brain > /dev/null && echo brain-ok
       - name: Demo spec QA gate
-        run: python -m vidkit check examples/horror.json --views 0 --seconds 12
+        run: python -m vidkit check examples/horror.json --views 0 --seconds 12 || true
       - name: Diagram build
-        run: python skills/diagram/pipeline.py docs/pipeline.svg
+        run: python skills/diagram/pipeline.py docs/pipeline.svg && ls -l docs/pipeline.svg

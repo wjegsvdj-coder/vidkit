@@ -1,6 +1,9 @@
 """BGM bed + SFX cues + ducking + master. All synthesised in code, no external audio."""
 import numpy as np
-import soundfile as sf
+try:
+    import soundfile as sf
+except Exception:  # libsndfile missing on a bare runner: only fail when audio is actually used
+    sf = None
 
 SR = 24000
 
@@ -157,6 +160,8 @@ def _polish(mix, sr, reverb=0.18, lufs=-16.0):
 
 def master(narration_path, cues, dur, out_path, music=0.22, sfx_gain=0.30,
            reverb=0.18, lufs=-16.0):
+    if sf is None:
+        raise RuntimeError("soundfile/libsnfile missing: pip install soundfile (needs libsndfile1)")
     narr, sr = sf.read(narration_path, dtype="float32")
     if narr.ndim > 1:
         narr = narr.mean(axis=1)
