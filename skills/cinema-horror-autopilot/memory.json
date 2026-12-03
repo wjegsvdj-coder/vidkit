@@ -1,0 +1,87 @@
+{
+ "channel_profile": {
+  "language": "hi",
+  "channel": "KathaSutra",
+  "niche": "horror-suspense-mystery long-form",
+  "pacing": {
+   "cut_seconds": [
+    1.5,
+    2.5
+   ],
+   "words_per_second": [
+    2.4,
+    2.6
+   ]
+  },
+  "voice_cast": {
+   "narrator": "hi-IN-MadhurNeural",
+   "female": "hi-IN-SwaraNeural",
+   "stranger": "hi-IN-MadhurNeural+aecho"
+  },
+  "monetisation_safety": [
+   "no gore",
+   "no child harm",
+   "no animal cruelty",
+   "no real crime victims",
+   "no religious mockery"
+  ],
+  "rules": {
+   "mode": "APPROVAL",
+   "upload_slot_utc": "13:00",
+   "max_uploads_per_day": 1,
+   "lufs": -16,
+   "cta_min_views": 10000,
+   "long_form_only": true
+  }
+ },
+ "horror_craft_playbook": {
+  "retention": [
+   "open loop every 40-50s",
+   "two live questions",
+   "pattern interrupt 20-30s",
+   "false calm before the scare",
+   "unresolved ending"
+  ],
+  "mystery_rules": [
+   "never open the door after 11:30",
+   "never answer a voice that knows your name",
+   "never look into the well after sunset"
+  ],
+  "chekhov": [
+   "plant a small object in act 1 and make it the twist",
+   "a rule stated early is broken by someone we trust"
+  ],
+  "banned_cliches": [
+   "it was all a dream",
+   "the narrator was the ghost from line one",
+   "a sudden unexplained monster",
+   "AI-looking fog wall"
+  ]
+ },
+ "competitor_intel": {
+  "videos": [],
+  "patterns": [],
+  "updated": null
+ },
+ "own_analytics": {
+  "videos": [],
+  "updated": null
+ },
+ "evolved_rules": [
+  {
+   "rule": "no CTA below 10k views",
+   "at": "2026-12-03"
+  }
+ ],
+ "story_archive": [
+  {
+   "setting": "purana dharamshala, kamra nau",
+   "twist_type": "jo bachane aaya tha wahi andar se aaya tha",
+   "lead": "narrator",
+   "episode": 1
+  }
+ ],
+ "meta": {
+  "updated": "2026-12-03T00:29:31Z"
+ }
+}
