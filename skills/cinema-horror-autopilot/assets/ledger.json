@@ -1,0 +1,106 @@
+{
+ "assets": [
+  {
+   "shot": 0,
+   "file": "img000.jpg",
+   "query": "dark foggy indian village night cinematic",
+   "license": "generated in code",
+   "source": "vidkit"
+  },
+  {
+   "shot": 1,
+   "file": "img001.jpg",
+   "query": "dark foggy indian village night cinematic",
+   "license": "generated in code",
+   "source": "vidkit"
+  },
+  {
+   "shot": 2,
+   "file": "img002.jpg",
+   "query": "dark foggy indian village night cinematic",
+   "license": "generated in code",
+   "source": "vidkit"
+  },
+  {
+   "shot": 0,
+   "file": "img000.jpg",
+   "query": "dark foggy indian village night cinematic",
+   "license": "generated in code",
+   "source": "vidkit"
+  },
+  {
+   "shot": 1,
+   "file": "img001.jpg",
+   "query": "dark foggy indian village night cinematic",
+   "license": "generated in code",
+   "source": "vidkit"
+  },
+  {
+   "shot": 2,
+   "file": "img002.jpg",
+   "query": "dark foggy indian village night cinematic",
+   "license": "generated in code",
+   "source": "vidkit"
+  },
+  {
+   "shot": 0,
+   "file": "img000.jpg",
+   "query": "foggy night village",
+   "url": "https://live.staticflickr.com/696/32509656966_3a1586fa18_b.jpg",
+   "title": "the box",
+   "license": "by-nd 2.0",
+   "source": "flickr",
+   "page": "https://www.flickr.com/photos/104145266@N07/32509656966"
+  },
+  {
+   "shot": 1,
+   "file": "img001.jpg",
+   "query": "foggy night village",
+   "url": "https://live.staticflickr.com/8362/8336254705_8fc2e19af8_b.jpg",
+   "title": "beauty of distorted light",
+   "license": "by 2.0",
+   "source": "flickr",
+   "page": "https://www.flickr.com/photos/71158895@N03/8336254705"
+  },
+  {
+   "shot": 2,
+   "file": "img002.jpg",
+   "query": "foggy night village",
+   "url": "https://live.staticflickr.com/7172/6388266319_86eb498021_b.jpg",
+   "title": "A place to sleep",
+   "license": "by-sa 2.0",
+   "source": "flickr",
+   "page": "https://www.flickr.com/photos/45313040@N08/6388266319"
+  },
+  {
+   "shot": 0,
+   "file": "img000.jpg",
+   "query": "foggy night village",
+   "url": "https://live.staticflickr.com/8362/8336254705_8fc2e19af8_b.jpg",
+   "title": "beauty of distorted light",
+   "license": "by 2.0",
+   "source": "flickr",
+   "page": "https://www.flickr.com/photos/71158895@N03/8336254705"
+  },
+  {
+   "shot": 1,
+   "file": "img001.jpg",
+   "query": "foggy night village",
+   "url": "https://live.staticflickr.com/7172/6388266319_86eb498021_b.jpg",
+   "title": "A place to sleep",
+   "license": "by-sa 2.0",
+   "source": "flickr",
+   "page": "https://www.flickr.com/photos/45313040@N08/6388266319"
+  },
+  {
+   "shot": 2,
+   "file": "img002.jpg",
+   "query": "foggy night village",
+   "url": "https://live.staticflickr.com/3066/2934667901_b339a68d68_b.jpg",
+   "title": "Foggy Night",
+   "license": "by 2.0",
+   "source": "flickr",
+   "page": "https://www.flickr.com/photos/82174360@N00/2934667901"
+  }
+ ]
+}

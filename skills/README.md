@@ -58,3 +58,22 @@ The agent has a real browser, so policy and competitor checks happen live instea
 * screenshots saved into `docs/` as evidence
 
 It is a tool, not a dependency, so nothing to install.
+
+## 6. cinema-horror-autopilot
+
+The full showrunner, from the owner's uploaded spec: living `memory.json`, 3-pass story
+engineering, multi-voice narration, licensed visuals, cinema assembly, subtitles last.
+
+```bash
+python skills/cinema-horror-autopilot/scripts/main.py blueprint --premise "purana dharamshala"
+python skills/cinema-horror-autopilot/scripts/main.py voice    --script work/script.json --work work/audio
+python skills/cinema-horror-autopilot/scripts/main.py visuals  --script work/script.json --work work/images
+python skills/cinema-horror-autopilot/scripts/main.py assemble --script work/script.json --work work --out out/episode.mp4
+python skills/cinema-horror-autopilot/scripts/main.py subs     --script work/script.json --work work --video out/episode.mp4
+python skills/cinema-horror-autopilot/scripts/main.py qa       --video work/final_subs.mp4 --script work/script.json
+```
+
+Owner overrides baked in: LONG only (no Shorts), APPROVAL (private draft, never auto-publish),
+-16 LUFS, no gore, one upload per day, no "Ramu"/moral wording anywhere.
+Visuals come from Openverse and Wikimedia (CC/PD only, ND and NC rejected) with every file
+logged in `assets/ledger.json`; the code-painted plate is only the last resort.
